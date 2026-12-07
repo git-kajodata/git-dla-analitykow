@@ -1,4 +1,4 @@
-# Projekt analityczny KajoData
+# Analiza sprzedaży
 
 Repozytorium do nauki Gita na przykładach analitycznych.
 
