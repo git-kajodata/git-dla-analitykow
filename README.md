@@ -4,7 +4,7 @@ Repozytorium do nauki Gita na przykładach analitycznych.
 
 ## Cel projektu
 
-Ćwiczenie podstawowego workflow Gita na plikach Markdwon i SQL.
+Ćwiczenie podstawowego workflow Gita na plikach Markdown i SQL.
 
 ## Zakres
 
@@ -24,3 +24,7 @@ Repozytorium powstaje na kursie Git dla analityków.
 ## Autor
 
 Kajo Rudziński, KajoData.
+
+## Dane
+
+Dane pochodzą z bazy sprzedaży.
