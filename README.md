@@ -19,3 +19,7 @@ Projekt jest synchronizowany z GitHubem.
 ## Źródło
 
 Repozytorium powstaje na kursie Git dla analityków.
+
+## Autor
+
+Kajo Rudziński, KajoData.
