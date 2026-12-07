@@ -1,4 +1,4 @@
-# Projekt analityczny
+# Projekt analityczny KajoData
 
 Repozytorium do nauki Gita na przykładach analitycznych.
 
