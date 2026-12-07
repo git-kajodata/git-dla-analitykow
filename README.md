@@ -27,4 +27,4 @@ Kajo Rudziński, KajoData.
 
 ## Dane
 
-Dane pochodzą z bazy sprzedaży.
+Dane pochodzą z bazy sprzedaży i są odświeżane codziennie.
