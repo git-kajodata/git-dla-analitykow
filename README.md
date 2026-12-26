@@ -12,6 +12,7 @@ Repozytorium do nauki Gita na przykładach analitycznych.
 - zapytania SQL
 - praca z agentami AI
 - dokumentacja danych
+- definicje metryk
 
 ## Repozytorium zdalne
 
