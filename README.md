@@ -29,3 +29,4 @@ Kajo Rudziński, KajoData.
 ## Dane
 
 Dane pochodzą z bazy sprzedaży i są odświeżane codziennie.
+Obejmują zamówienia od 2024 roku.
